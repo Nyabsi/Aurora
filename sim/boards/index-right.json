@@ -1,0 +1,20 @@
+{
+ "clock": "E10",
+ "reset": "K6",
+ "sync": "J11",
+ "ready": "K11",
+ "bus": [
+  "L10",
+  "J9",
+  "K10",
+  "K9"
+ ],
+ "lines": "sensors-index.txt",
+ "e_on_a": "0x00024000",
+ "sensors": "0x03FBFFBE",
+ "lookouts": [
+  "0x0022100E",
+  "0x01504280",
+  "0x02090C20"
+ ]
+}

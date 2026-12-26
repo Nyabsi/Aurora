@@ -1,0 +1,233 @@
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at https://mozilla.org/MPL/2.0/.
+#
+# Authors:
+#	Nyabsi <nyabsi@sovellus.cc>
+
+# Made by scripts/lists.py from stock.asc for channels 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,23,24,25,26,27,28,29, in the order their wires were laid.
+#
+# The cells that change, each with its module. An input is a name (it keeps its wire),
+# name:column.row.number (it now comes from that cell) or - (not used). A cell whose table
+# is 0000 was not in use.
+
+# cell    module       input 0            input 1            input 2            input 3            table before
+
+# FPGA channel 0: pads C11 (A) and A11 (B)
+10 26 7   e_hold       pulse:11.28.6      asleep:5.24.2      resting:10.22.6    -                  0000
+12 27 3   e_gate       pulse:11.28.6      level:10.22.7      -                  -                  0000
+13 29 1   pad          one:10.26.7        select             enable             other              b080
+11 29 6   pad          other              enable             one:12.27.3        select             c088
+13 29 0   pad          one                enable             select             other:10.26.7      8c80
+11 29 7   pad          select             one                other:12.27.3      enable             d800
+
+# FPGA channel 1: pads D11 (A) and D10 (B)
+9 27 3    e_hold       pulse:10.28.4      asleep:9.25.1      resting:2.24.1     -                  0000
+9 27 7    e_gate       pulse:10.28.4      level:9.24.2       -                  -                  0000
+12 27 7   pad          other              select             one:9.27.3         enable             e200
+10 24 2   pad          select             other              one:9.27.7         enable             e400
+10 24 4   pad          select             one                other:9.27.3       enable             d800
+10 24 3   pad          enable             other:9.27.7       one                select             a088
+
+# FPGA channel 2: pads C10 (A) and A10 (B)
+12 28 3   e_hold       pulse:10.28.7      asleep:7.23.3      resting:14.32.5    -                  0000
+13 30 1   e_gate       pulse:10.28.7      level:9.24.5       -                  -                  0000
+12 23 7   pad          other              enable             select             one:12.28.3        c808
+15 32 0   pad          other              enable             one:13.30.1        select             c088
+17 32 2   pad          select             other:12.28.3      enable             one                e040
+17 32 1   pad          one                enable             other:13.30.1      select             88c0
+
+# FPGA channel 3: pads D9 (A) and C9 (B)
+11 31 4   e_hold       pulse:11.28.5      asleep:7.23.7      resting:10.32.7    -                  0000
+12 30 4   e_gate       pulse:11.28.5      level:10.23.5      -                  -                  0000
+13 32 0   pad          other              enable             one:11.31.4        select             c088
+13 32 2   pad          other              enable             one:12.30.4        select             c088
+13 32 1   pad          select             other:11.31.4      enable             one                e040
+13 32 3   pad          select             other:12.30.4      enable             one                e040
+
+# FPGA channel 4: pads A7 (A) and C7 (B)
+11 31 5   e_hold       pulse:11.28.2      asleep:5.22.4      resting:9.29.0     -                  0000
+11 31 6   e_gate       pulse:11.28.2      level:7.27.3       -                  -                  0000
+13 31 6   pad          enable             other              one:11.31.5        select             a088
+13 32 5   pad          other              select             one:11.31.6        enable             e200
+13 31 7   pad          one                enable             select             other:11.31.5      8c80
+13 32 6   pad          enable             one                select             other:11.31.6      8a80
+
+# FPGA channel 5: pads D7 (A) and D6 (B)
+11 31 7   e_hold       pulse:10.28.2      asleep:10.20.4     resting:10.31.4    -                  0000
+12 30 5   e_gate       pulse:10.28.2      level:10.23.1      -                  -                  0000
+11 32 0   pad          other              enable             one:11.31.7        select             c088
+11 32 2   pad          other              enable             one:12.30.5        select             c088
+11 32 1   pad          select             other:11.31.7      enable             one                e040
+11 32 3   pad          select             other:12.30.5      enable             one                e040
+
+# FPGA channel 6: pads A6 (A) and C6 (B)
+9 22 7    e_hold       pulse:11.18.1      asleep:5.22.7      resting:7.18.4     -                  0000
+12 19 2   e_gate       pulse:11.18.1      level:12.18.4      -                  -                  0000
+11 32 5   pad          other              enable             one:9.22.7         select             c088
+12 18 0   pad          one:12.19.2        select             enable             other              b080
+11 32 6   pad          select             other:9.22.7       enable             one                e040
+12 18 6   pad          other:12.19.2      select             enable             one                e020
+
+# FPGA channel 7: pads D5 (A) and D4 (B)
+7 30 6    e_hold       pulse:7.29.7       asleep:5.22.6      resting:9.30.7     -                  0000
+7 30 7    e_gate       pulse:7.29.7       level:9.30.3       -                  -                  0000
+7 29 0    pad          other              enable             one:7.30.6         select             c088
+9 30 0    pad          other              enable             one:7.30.7         select             c088
+7 29 1    pad          select             other:7.30.6       enable             one                e040
+9 30 4    pad          one                enable             other:7.30.7       select             88c0
+
+# FPGA channel 8: pads A5 (A) and C5 (B)
+3 26 1    e_hold       pulse:5.31.5       asleep:4.24.6      resting:12.17.2    -                  0000
+4 30 4    e_gate       pulse:5.31.5       level:6.29.2       -                  -                  0000
+5 31 7    pad          select             other              enable             one:3.26.1         e040
+6 29 0    pad          other              enable             one:4.30.4         select             c088
+5 31 6    pad          one                enable             other:3.26.1       select             88c0
+6 29 1    pad          select             other:4.30.4       enable             one                e040
+
+# FPGA channel 9: pads A4 (A) and C4 (B)
+3 26 2    e_hold       pulse:2.27.5       asleep:4.24.5      resting:4.28.2     -                  0000
+3 26 3    e_gate       pulse:2.27.5       level:4.28.5       -                  -                  0000
+2 27 6    pad          other              enable             one:3.26.2         select             c088
+4 28 0    pad          other              enable             one:3.26.3         select             c088
+2 27 7    pad          select             other:3.26.2       enable             one                e040
+4 28 1    pad          select             one                enable             other:3.26.3       d080
+
+# FPGA channel 10: pads A3 (A) and C3 (B)
+1 24 4    e_hold       pulse:1.25.3       asleep:4.24.7      resting:3.23.2     -                  0000
+4 23 1    e_gate       pulse:1.25.3       level:3.23.7       -                  -                  0000
+1 25 0    pad          select             other              one:1.24.4         enable             e400
+3 23 0    pad          other              enable             select             one:4.23.1         c808
+1 25 1    pad          enable             other:1.24.4       one                select             a088
+3 23 1    pad          other:4.23.1       select             enable             one                e020
+
+# FPGA channel 11: pads A2 (A) and A1 (B)
+4 30 5    e_hold       pulse:5.31.3       asleep:5.24.6      resting:5.32.7     -                  0000
+6 32 1    e_gate       pulse:5.31.3       level:5.32.3       -                  -                  0000
+5 31 0    pad          enable             other              one:4.30.5         select             a088
+5 32 0    pad          other              enable             one:6.32.1         select             c088
+5 31 1    pad          select             enable             one                other:4.30.5       c480
+5 32 6    pad          one                enable             other:6.32.1       select             88c0
+
+# FPGA channel 12: pads B1 (A) and C1 (B)
+9 32 1    e_hold       pulse:10.28.3      asleep:7.23.1      resting:3.29.1     -                  0000
+9 32 2    e_gate       pulse:10.28.3      level:6.29.4       -                  -                  0000
+11 29 3   pad          enable             other              one:9.32.1         select             a088
+11 29 0   pad          select             other              one:9.32.2         enable             e400
+11 29 2   pad          select             other:9.32.1       one                enable             e400
+11 29 1   pad          enable             other:9.32.2       one                select             a088
+
+# FPGA channel 13: pads E4 (A) and F4 (B)
+3 26 5    e_hold       pulse:2.27.3       asleep:9.25.6      resting:2.22.2     -                  0000
+4 23 3    e_gate       pulse:2.27.3       level:2.22.3       -                  -                  0000
+2 27 0    pad          other              enable             one:3.26.5         select             c088
+2 22 5    pad          other              enable             one:4.23.3         select             c088
+2 27 1    pad          select             one                enable             other:3.26.5       d080
+2 22 4    pad          select             other:4.23.3       enable             one                e040
+
+# FPGA channel 14: pads D3 (A) and D1 (B)
+4 23 5    e_hold       pulse:2.23.5       asleep:5.25.6      resting:7.28.3     -                  0000
+4 23 6    e_gate       pulse:2.23.5       level:2.23.4       -                  -                  0000
+2 23 0    pad          other              select             one:4.23.5         enable             e200
+2 23 2    pad          other              select             one:4.23.6         enable             e200
+2 23 1    pad          enable             other:4.23.5       select             one                a808
+2 23 3    pad          enable             other:4.23.6       select             one                a808
+
+# FPGA channel 15: pads G4 (A) and H4 (B)
+2 20 4    e_hold       pulse:2.23.6       asleep:6.21.4      resting:2.19.7     -                  0000
+2 20 5    e_gate       pulse:2.23.6       level:2.23.7       -                  -                  0000
+2 21 3    pad          select             one:2.20.4         other              enable             d800
+2 21 0    pad          enable             other              one:2.20.5         select             a088
+2 21 2    pad          enable             one                other:2.20.4       select             88a0
+2 21 1    pad          select             one                enable             other:2.20.5       d080
+
+# FPGA channel 16: pads F3 (A) and E1 (B)
+7 32 0    e_hold       pulse:7.26.2       asleep:5.25.3      resting:5.29.1     -                  0000
+4 30 6    e_gate       pulse:7.26.2       level:6.29.3       -                  -                  0000
+13 29 5   pad          enable             other              one:7.32.0         select             a088
+6 29 5    pad          other              enable             one:4.30.6         select             c088
+6 29 7    pad          one                enable             other:7.32.0       select             88c0
+6 29 6    pad          enable             one                select             other:4.30.6       8a80
+
+# FPGA channel 17: pads G1 (A) and G3 (B)
+2 20 6    e_hold       pulse:2.19.3       asleep:9.22.6      resting:4.20.2     -                  0000
+2 20 7    e_gate       pulse:2.19.3       level:4.20.5       -                  -                  0000
+2 19 0    pad          select             other              enable             one:2.20.6         e040
+4 20 7    pad          other              select             one:2.20.7         enable             e200
+2 19 1    pad          other:2.20.6       enable             one                select             c088
+4 20 6    pad          enable             other:2.20.7       select             one                a808
+
+# FPGA channel 18: pads J3 (A) and J1 (B)
+3 26 6    e_hold       pulse:1.25.6       asleep:5.25.5      resting:1.24.2     -                  0000
+1 28 4    e_gate       pulse:1.25.6       level:1.24.5       -                  -                  0000
+1 25 7    pad          other              select             enable             one:3.26.6         e020
+1 24 0    pad          enable             select             one:1.28.4         other              a280
+10 24 0   pad          one                select             other:3.26.6       enable             b800
+1 24 1    pad          select             other:1.28.4       one                enable             e400
+
+# FPGA channel 19: pads L1 (A) and K3 (B)
+11 23 4   e_hold       pulse:11.28.7      asleep:5.26.7      resting:6.18.7     -                  0000
+11 23 5   e_gate       pulse:11.28.7      level:7.27.7       -                  -                  0000
+10 18 3   pad          select             one:11.23.4        other              enable             d800
+10 18 0   pad          enable             select             other              one:11.23.5        a820
+10 18 2   pad          enable             one                other:11.23.4      select             88a0
+10 18 1   pad          select             one                other:11.23.5      enable             d800
+
+# FPGA channel 23: pads K4 (A) and L4 (B)
+9 16 4    e_hold       pulse:10.16.4      asleep:10.20.7     resting:9.17.6     -                  0000
+9 16 5    e_gate       pulse:10.16.4      level:9.17.1       -                  -                  0000
+10 13 6   pad          enable             one:9.16.4         select             other              8a80
+9 17 0    pad          other              select             one:9.16.5         enable             e200
+10 13 7   pad          one                select             other:9.16.4       enable             b800
+9 17 7    pad          enable             other:9.16.5       select             one                a808
+
+# FPGA channel 24: pads M4 (A) and P4 (B)
+9 16 6    e_hold       pulse:10.16.3      asleep:5.26.6      resting:11.17.7    -                  0000
+10 15 0   e_gate       pulse:10.16.3      level:10.16.6      -                  -                  0000
+11 15 3   pad          other              enable             one:9.16.6         select             c088
+11 15 0   pad          select             one:10.15.0        enable             other              d080
+11 15 2   pad          select             other:9.16.6       enable             one                e040
+11 15 1   pad          one                enable             other:10.15.0      select             88c0
+
+# FPGA channel 25: pads L5 (A) and L6 (B)
+16 14 4   e_hold       pulse:15.14.1      asleep:6.19.7      resting:19.12.6    -                  0000
+12 13 2   e_gate       pulse:15.14.1      level:7.16.7       -                  -                  0000
+16 12 3   pad          select             one:16.14.4        other              enable             d800
+16 12 0   pad          enable             select             other              one:12.13.2        a820
+16 12 2   pad          enable             one                other:16.14.4      select             88a0
+16 12 1   pad          select             one                other:12.13.2      enable             d800
+
+# FPGA channel 26: pads M6 (A) and P5 (B)
+13 16 3   e_hold       pulse:15.18.2      asleep:6.19.4      resting:15.15.4    -                  0000
+12 14 4   e_gate       pulse:15.18.2      level:7.17.6       -                  -                  0000
+17 10 4   pad          other              enable             one:13.16.3        select             c088
+17 11 0   pad          other              enable             one:12.14.4        select             c088
+17 11 2   pad          one                enable             select             other:13.16.3      8c80
+17 11 1   pad          select             other:12.14.4      enable             one                e040
+
+# FPGA channel 27: pads L8 (A) and L9 (B)
+13 16 4   e_hold       pulse:15.14.4      asleep:5.24.4      resting:15.15.0    -                  0000
+16 15 3   e_gate       pulse:15.14.4      -                  level:14.16.3      -                  0000
+17 15 3   pad          select             one:13.16.4        other              enable             d800
+17 15 1   pad          select             one:16.15.3        other              enable             d800
+17 15 2   pad          enable             one                other:13.16.4      select             88a0
+17 15 0   pad          enable             one                other:16.15.3      select             88a0
+
+# FPGA channel 28: pads M7 (A) and M9 (B)
+13 16 5   e_hold       pulse:15.14.6      asleep:5.25.1      resting:15.15.6    -                  0000
+13 16 6   e_gate       pulse:15.14.6      level:12.18.7      -                  -                  0000
+14 15 3   pad          select             one:13.16.5        other              enable             d800
+14 15 0   pad          enable             other              one:13.16.6        select             a088
+14 15 2   pad          enable             one                other:13.16.5      select             88a0
+14 15 1   pad          select             one                enable             other:13.16.6      d080
+
+# FPGA channel 29: pads L12 (A) and K12 (B)
+12 19 3   e_hold       pulse:11.18.5      asleep:6.21.3      resting:11.17.6    -                  0000
+13 18 2   e_gate       pulse:11.18.5      level:14.16.6      -                  -                  0000
+13 17 3   pad          select             other              enable             one:12.19.3        e040
+13 17 1   pad          select             one:13.18.2        other              enable             d800
+13 17 2   pad          enable             one                other:12.19.3      select             88a0
+13 17 0   pad          enable             one                other:13.18.2      select             88a0
+
+# the pulse that puts sensors to sleep ends low
+11 25 1   sleep_pulse  -                  idle               edges              start              fc30

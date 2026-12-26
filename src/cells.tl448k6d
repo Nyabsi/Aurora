@@ -1,0 +1,84 @@
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at https://mozilla.org/MPL/2.0/.
+#
+# Authors:
+#	Nyabsi <nyabsi@sovellus.cc>
+
+# The cells of Tundra's design that change. An input is a name (it keeps its
+# wire), name:column.row.number (it now comes from that cell) or - (not used).
+
+# cell    module       input 0            input 1            input 2            input 3            Tundra's table
+11 25 1   sleep_pulse  -                  idle               edges              start              fc30
+
+# sensor 4 (FPGA channel 6, E on pin B7)
+11 32 6   e_drive      asleep:5.22.7      pulse              enable             resting:7.18.4     e040
+12 18 6   e_level      level              -                  enable             pulse:11.18.1      e020
+
+# sensor 0 (FPGA channel 0, E on pin B1)
+13 29 0   e_drive      resting:10.22.6    enable             asleep:5.24.2      pulse              8c80
+11 29 7   e_level      -                  pulse:11.28.6      level              enable             d800
+
+# sensor 1 (FPGA channel 1, E on pin B2)
+10 24 4   e_drive      asleep:9.25.1      resting:2.24.1     pulse              enable             d800
+10 24 3   e_level      enable             level              pulse:10.28.4      -                  a088
+
+# sensor 2 (FPGA channel 4, E on pin B5)
+13 31 7   e_drive      resting:9.29.0     enable             asleep:5.22.4      pulse              8c80
+13 32 6   e_level      enable             pulse:11.28.2      -                  level              8a80
+
+# sensor 3 (FPGA channel 5, E on pin B6)
+11 32 1   e_drive      asleep:10.20.4     pulse              enable             resting:10.31.4    e040
+11 32 3   e_level      -                  level              enable             pulse:10.28.2      e040
+
+# sensor 5 (FPGA channel 7, E on pin B8)
+7 29 1    e_drive      asleep:5.22.6      pulse              enable             resting:9.30.7     e040
+9 30 4    e_level      pulse:7.29.7       enable             level              -                  88c0
+
+# sensor 6 (FPGA channel 13, E on pin A14)
+2 27 0    e_drive      resting:2.22.2     enable             pulse              asleep:9.25.6      c088
+2 22 5    e_level      pulse:2.27.3       enable             level              -                  c088
+
+# sensor 7 (FPGA channel 14, E on pin A15)
+2 23 0    e_drive      resting:7.28.3     asleep:5.25.6      pulse              enable             e200
+2 23 2    e_level      pulse:2.23.5       -                  level              enable             e200
+
+# sensor 8 (FPGA channel 15, E on pin A16)
+2 21 3    e_drive      asleep:6.21.4      pulse              resting:2.19.7     enable             d800
+2 21 0    e_level      enable             pulse:2.23.6       level              -                  a088
+
+# sensor 9 (FPGA channel 16, E on pin A17)
+13 29 5   e_drive      enable             resting:5.29.1     pulse              asleep:5.25.3      a088
+6 29 5    e_level      pulse:7.26.2       enable             level              -                  c088
+
+# sensor 10 (FPGA channel 17, E on pin A18)
+2 19 0    e_drive      asleep:9.22.6      resting:4.20.2     enable             pulse              e040
+4 20 7    e_level      pulse:2.19.3       -                  level              enable             e200
+
+# sensor 11 (FPGA channel 23, E on pin A24)
+10 13 6   e_drive      enable             pulse              asleep:10.20.7     resting:9.17.6     8a80
+9 17 0    e_level      pulse:10.16.4      -                  level              enable             e200
+
+# sensor 12 (FPGA channel 24, E on pin A25)
+11 15 3   e_drive      resting:11.17.7    enable             pulse              asleep:5.26.6      c088
+11 15 0   e_level      -                  level              enable             pulse:10.16.3      d080
+
+# sensor 13 (FPGA channel 25, E on pin A26)
+16 12 3   e_drive      asleep:6.19.7      pulse              resting:19.12.6    enable             d800
+16 12 0   e_level      enable             -                  pulse:15.14.1      level              a820
+
+# sensor 14 (FPGA channel 26, E on pin A27)
+17 10 4   e_drive      resting:15.15.4    enable             pulse              asleep:6.19.4      c088
+17 11 0   e_level      pulse:15.18.2      enable             level              -                  c088
+
+# sensor 15 (FPGA channel 27, E on pin A28)
+17 15 3   e_drive      asleep:5.24.4      pulse              resting:15.15.0    enable             d800
+17 15 1   e_level      -                  level              pulse:15.14.4      enable             d800
+
+# sensor 16 (FPGA channel 28, E on pin A29)
+14 15 3   e_drive      asleep:5.25.1      pulse              resting:15.15.6    enable             d800
+14 15 0   e_level      enable             pulse:15.14.6      level              -                  a088
+
+# sensor 17 (FPGA channel 29, E on pin A30)
+13 17 3   e_drive      asleep:6.21.3      resting:11.17.6    enable             pulse              e040
+13 17 1   e_level      -                  level              pulse:11.18.5      enable             d800
