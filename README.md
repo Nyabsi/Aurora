@@ -1,8 +1,10 @@
 # Aurora
 
-Aurora is the FPGA design for [Borealis](https://github.com/Nyabsi/Borealis). It fixes a bug in the stock design 2.26 where the light sensors do not sleep.
+Aurora is the FPGA counterpart for [Borealis](https://github.com/Nyabsi/Borealis). 
 
-The stock design is not included. You bring the file, and the build patches it.
+It fixes a bug in the stock FPGA code on version 2.26 where the light sensors can not go to sleep.
+
+The original files are not provided. You can bring your own if you ever need to build these patches, *I doubt it though*.
 
 ## Building
 
